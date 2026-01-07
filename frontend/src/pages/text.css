@@ -1,0 +1,7 @@
+.space-gradient {
+   color: white;
+  font-weight: 700;
+  text-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.8),
+    0 4px 16px rgba(0, 0, 0, 0.6);
+}

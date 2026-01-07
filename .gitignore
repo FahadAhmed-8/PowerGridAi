@@ -1,0 +1,19 @@
+# --- Frontend / Node ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.local/
+
+# --- Backend / Python ---
+ml-prediction-app/__pycache__/
+ml-prediction-app/venv/
+ml-prediction-app/env/
+ml-prediction-app/.env
+ml-prediction-app/*.joblib
+ml-prediction-app/*.csv
+
+# --- General / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,101 @@
+/* Galaxy Starry Background Styles */
+.starry-bg {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #1a0b2e 0%, #0a0414 50%, #000000 100%);
+}
+
+/* Large glowing stars - optimized */
+.starry-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    /* Corners */
+    radial-gradient(circle at 5% 5%, rgba(255, 159, 252, 1) 0%, transparent 3px),
+    radial-gradient(circle at 95% 8%, rgba(82, 39, 255, 1) 0%, transparent 3px),
+    radial-gradient(circle at 8% 95%, rgba(255, 159, 252, 1) 0%, transparent 3px),
+    radial-gradient(circle at 92% 96%, rgba(82, 39, 255, 1) 0%, transparent 3px),
+    /* Edges */
+    radial-gradient(circle at 50% 5%, rgba(255, 159, 252, 0.9) 0%, transparent 2.8px),
+    radial-gradient(circle at 5% 50%, rgba(82, 39, 255, 0.9) 0%, transparent 2.8px),
+    radial-gradient(circle at 95% 50%, rgba(255, 159, 252, 0.9) 0%, transparent 2.8px),
+    radial-gradient(circle at 50% 95%, rgba(82, 39, 255, 0.9) 0%, transparent 2.8px),
+    /* Center area */
+    radial-gradient(circle at 35% 35%, rgba(82, 39, 255, 0.85) 0%, transparent 2.5px),
+    radial-gradient(circle at 65% 65%, rgba(255, 159, 252, 0.85) 0%, transparent 2.5px);
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(0.5px) drop-shadow(0 0 20px rgba(255, 159, 252, 0.6)) drop-shadow(0 0 25px rgba(82, 39, 255, 0.5));
+  animation: flashPulse1 2s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Medium stars - optimized */
+.starry-bg::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    /* Corners and edges spread */
+    radial-gradient(circle at 2% 2%, rgba(82, 39, 255, 0.8) 0%, transparent 2px),
+    radial-gradient(circle at 98% 3%, rgba(255, 159, 252, 0.8) 0%, transparent 2px),
+    radial-gradient(circle at 3% 98%, rgba(255, 159, 252, 0.8) 0%, transparent 2px),
+    radial-gradient(circle at 97% 97%, rgba(82, 39, 255, 0.8) 0%, transparent 2px),
+    radial-gradient(circle at 25% 15%, rgba(255, 159, 252, 0.7) 0%, transparent 1.8px),
+    radial-gradient(circle at 75% 20%, rgba(82, 39, 255, 0.7) 0%, transparent 1.8px),
+    radial-gradient(circle at 20% 80%, rgba(82, 39, 255, 0.7) 0%, transparent 1.8px),
+    radial-gradient(circle at 80% 75%, rgba(255, 159, 252, 0.7) 0%, transparent 1.8px),
+    radial-gradient(circle at 50% 50%, rgba(255, 159, 252, 0.6) 0%, transparent 1.6px);
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(0.3px) drop-shadow(0 0 15px rgba(82, 39, 255, 0.4));
+  animation: flashPulse2 2.5s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Ensure content stays above stars */
+.starry-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Optimized flash pulse animations - only animate opacity */
+@keyframes flashPulse1 {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  15%, 85% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  70% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes flashPulse2 {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  20%, 80% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0.5;
+  }
+  60% {
+    opacity: 0.3;
+  }
+}

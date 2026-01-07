@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* POWERGRID Smart Infrastructure - Professional Design System
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Professional Infrastructure Theme */
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* POWERGRID Primary - Professional Blue */
+    --primary: 217 91% 51%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 217 91% 65%;
+    --primary-dark: 217 91% 35%;
+
+    /* Secondary - Clean Professional */
+    --secondary: 215 20% 95%;
+    --secondary-foreground: 215 25% 25%;
+
+    --muted: 215 20% 96%;
+    --muted-foreground: 215 16% 46%;
+
+    --accent: 217 91% 95%;
+    --accent-foreground: 217 91% 25%;
+
+    /* Status Colors for Risk Assessment */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 76% 50%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 84% 75%;
+
+    /* Energy Theme Accents */
+    --energy: 45 93% 58%;
+    --energy-foreground: 0 0% 100%;
+
+    /* Infrastructure Grays */
+    --border: 215 20% 90%;
+    --input: 215 20% 96%;
+    --ring: 217 91% 51%;
+
+    /* Gradients for Modern Appeal */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--muted)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary-dark)), hsl(var(--primary)));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(215 20% 98%));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(var(--success-light)));
+    --gradient-warning: linear-gradient(135deg, hsl(var(--warning)), hsl(var(--warning-light)));
+    --gradient-danger: linear-gradient(135deg, hsl(var(--destructive)), hsl(var(--destructive-light)));
+
+    /* Shadows for Depth */
+    --shadow-card: 0 4px 6px -1px hsl(217 91% 51% / 0.1), 0 2px 4px -1px hsl(217 91% 51% / 0.06);
+    --shadow-elevated: 0 10px 15px -3px hsl(217 91% 51% / 0.1), 0 4px 6px -2px hsl(217 91% 51% / 0.05);
+    --shadow-hero: 0 25px 50px -12px hsl(217 91% 51% / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Professional Infrastructure Theme */
+    --background: 215 28% 12%;
+    --foreground: 215 20% 92%;
+
+    --card: 215 28% 15%;
+    --card-foreground: 215 20% 92%;
+
+    --popover: 215 28% 15%;
+    --popover-foreground: 215 20% 92%;
+
+    --primary: 217 91% 65%;
+    --primary-foreground: 215 28% 12%;
+    --primary-light: 217 91% 75%;
+    --primary-dark: 217 91% 45%;
+
+    --secondary: 215 28% 18%;
+    --secondary-foreground: 215 20% 85%;
+
+    --muted: 215 28% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 91% 20%;
+    --accent-foreground: 217 91% 85%;
+
+    --success: 142 76% 45%;
+    --warning: 38 92% 55%;
+    --destructive: 0 84% 65%;
+
+    --border: 215 28% 22%;
+    --input: 215 28% 18%;
+    --ring: 217 91% 65%;
+
+    /* Dark Mode Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary-dark)), hsl(var(--primary)));
+    --gradient-hero: linear-gradient(135deg, hsl(215 28% 8%), hsl(var(--primary-dark)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(215 28% 18%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body, html {
+  margin: 0;
+  padding: 0;
+  background: transparent !important;
+}
+
+#root {
+  background: transparent;
+}
+}
